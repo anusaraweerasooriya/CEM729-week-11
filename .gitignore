@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MLflow tracking data (regenerate with: python -m src.train)
+mlruns/
+mlflow.db
